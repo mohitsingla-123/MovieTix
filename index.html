@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieTix - Your Ultimate Movie Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">MovieTix</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="nearby-theatres.html">Find Theatres</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="auth-buttons" id="authButtons">
+                <a href="signin.html" class="btn btn-secondary">Sign In</a>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Your Movie Adventure Starts Here</h1>
+            <p class="hero-subtitle">Book tickets instantly, choose your perfect seats, and enjoy the ultimate cinema experience</p>
+            <div class="hero-cta">
+                <a href="movies.html" class="btn btn-primary btn-hero">Explore Movies</a>
+                <a href="nearby-theatres.html" class="btn btn-secondary btn-hero">Find Theatres</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-section">
+        <h2 class="section-title">Now Showing</h2>
+        <div class="movies-grid">
+            <div class="movie-card">
+                <div class="movie-poster" style="background-image: url('https://images.unsplash.com/photo-1501862700950-18382cd41497?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Cosmic Odyssey</h3>
+                    <div class="movie-genre">Sci-Fi • Adventure</div>
+                    <a href="moviedetail.html?movie=Cosmic%20Odyssey" class="btn btn-primary" style="width: 100%; margin-top: 1rem; text-align: center;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster" style="background-image: url('https://images.unsplash.com/photo-1509343256512-d77a5cb3791b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Shadow Realm</h3>
+                    <div class="movie-genre">Horror • Thriller</div>
+                    <a href="moviedetail.html?movie=Shadow%20Realm" class="btn btn-primary" style="width: 100%; margin-top: 1rem; text-align: center;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster" style="background-image: url('https://images.unsplash.com/photo-1519748771451-a94c596fad67?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Love in Paris</h3>
+                    <div class="movie-genre">Romance • Drama</div>
+                    <a href="moviedetail.html?movie=Love%20in%20Paris" class="btn btn-primary" style="width: 100%; margin-top: 1rem; text-align: center;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster" style="background-image: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Fast Lane</h3>
+                    <div class="movie-genre">Action • Adventure</div>
+                    <a href="moviedetail.html?movie=Fast%20Lane" class="btn btn-primary" style="width: 100%; margin-top: 1rem; text-align: center;">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="nearby-theatres.html">Theatres</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

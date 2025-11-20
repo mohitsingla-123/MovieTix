@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Seats - MovieTix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">MovieTix</a>
+            <a href="movies.html" class="back-link">← Back to Movies</a>
+        </nav>
+    </header>
+
+    <section class="seat-selection-section">
+        <div class="seat-container">
+            <h2 class="section-title">Select Your Seats</h2>
+            <div class="seat-info">
+                <p id="movieName"></p>
+                <p id="theatreName"></p>
+                <p id="showTime"></p>
+            </div>
+
+            <div class="screen">SCREEN</div>
+
+            <div class="seats-grid" id="seatsGrid">
+                <!-- Seats will be populated by JavaScript -->
+            </div>
+
+            <div class="seat-legend">
+                <div class="legend-item">
+                    <span class="seat available"></span> Available
+                </div>
+                <div class="legend-item">
+                    <span class="seat selected"></span> Selected
+                </div>
+                <div class="legend-item">
+                    <span class="seat occupied"></span> Occupied
+                </div>
+            </div>
+
+            <div class="booking-summary">
+                <div class="summary-info">
+                    <p>Selected Seats: <strong id="selectedSeatsText">None</strong></p>
+                    <p>Price per seat: <strong>₹250</strong></p>
+                    <p>Total: <strong id="totalPrice">₹0</strong></p>
+                </div>
+                <a href="payment.html" class="btn btn-primary" id="proceedBtn" onclick="return proceedToPayment()">Proceed to Payment</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+    <script src="seat-selection.js"></script>
+</body>
+</html>

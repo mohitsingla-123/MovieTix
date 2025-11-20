@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - MovieTix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">MovieTix</a>
+            <a href="seat-selection.html" class="back-link">← Back</a>
+        </nav>
+    </header>
+
+    <section class="payment-section">
+        <div class="payment-container">
+            <h2 class="section-title">Complete Your Payment</h2>
+
+            <div class="payment-content">
+                <div class="booking-details">
+                    <h3>Booking Details</h3>
+                    <div class="detail-row">
+                        <span>Movie:</span>
+                        <strong id="paymentMovieName"></strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Theatre:</span>
+                        <strong id="paymentTheatreName"></strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Seats:</span>
+                        <strong id="paymentSeats"></strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Amount:</span>
+                        <strong id="paymentAmount"></strong>
+                    </div>
+                </div>
+
+                <div class="payment-form">
+                    <h3>Payment Method</h3>
+                    <form id="paymentForm">
+                        <div class="payment-methods">
+                            <label class="payment-method-option">
+                                <input type="radio" name="paymentMethod" value="card" checked>
+                                <span>Credit/Debit Card</span>
+                            </label>
+                            <label class="payment-method-option">
+                                <input type="radio" name="paymentMethod" value="upi">
+                                <span>UPI</span>
+                            </label>
+                            <label class="payment-method-option">
+                                <input type="radio" name="paymentMethod" value="wallet">
+                                <span>Wallet</span>
+                            </label>
+                        </div>
+
+                        <div id="cardForm" class="form-section">
+                            <div class="form-group">
+                                <label>Card Number</label>
+                                <input type="text" placeholder="1234 5678 9012 3456" maxlength="19" id="cardNumber">
+                            </div>
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="text" placeholder="123" maxlength="3" id="cvv">
+                            </div>
+                        </div>
+
+                        <div id="upiForm" class="form-section" style="display:none;">
+                            <div class="form-group">
+                                <label>UPI ID</label>
+                                <input type="email" placeholder="example@upi" id="upiId">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Pay Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+    <script src="payment.js"></script>
+</body>
+</html>

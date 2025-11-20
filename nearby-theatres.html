@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Nearby Theatres - MovieTix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">MovieTix</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="nearby-theatres.html" class="active">Find Theatres</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="auth-buttons" id="authButtons">
+                <a href="signin.html" class="btn btn-secondary">Sign In</a>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="theatres-section">
+        <div class="theatres-content">
+            <h2 class="section-title">Find Nearby Theatres</h2>
+            
+            <div class="location-selector">
+                <div class="location-options">
+                    <button class="location-btn active" data-city="lucknow">Lucknow</button>
+                    <button class="location-btn" data-city="delhi">Delhi</button>
+                    <button class="location-btn" data-city="mumbai">Mumbai</button>
+                </div>
+                <div class="distance-filter">
+                    <label>Distance: <span id="distanceValue">50</span> km</label>
+                    <input type="range" id="distanceSlider" min="5" max="100" value="50" step="5">
+                </div>
+            </div>
+
+            <div class="theatres-grid" id="theatresGrid">
+                <!-- Theatres will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="nearby-theatres.html">Find Theatres</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="theatres.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmation - MovieTix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">MovieTix</a>
+            <a href="userprofile.html" class="back-link">← My Bookings</a>
+        </nav>
+    </header>
+
+    <section class="confirmation-section">
+        <div class="confirmation-container">
+            <div class="success-message">
+                <div class="checkmark">✓</div>
+                <h2>Booking Confirmed!</h2>
+                <p>Your ticket has been successfully booked</p>
+            </div>
+
+            <div class="confirmation-details">
+                <div class="confirmation-box">
+                    <h3>Booking Reference</h3>
+                    <p class="booking-ref" id="bookingRef">MTX-2025-001234</p>
+                </div>
+
+                <div class="confirmation-info">
+                    <div class="info-section">
+                        <h4>Movie Details</h4>
+                        <p><strong>Movie:</strong> <span id="confMovieName"></span></p>
+                        <p><strong>Genre:</strong> <span id="confGenre"></span></p>
+                        <p><strong>Duration:</strong> <span id="confDuration"></span></p>
+                    </div>
+
+                    <div class="info-section">
+                        <h4>Theatre & Timing</h4>
+                        <p><strong>Theatre:</strong> <span id="confTheatreName"></span></p>
+                        <p><strong>Date:</strong> <span id="confDate"></span></p>
+                        <p><strong>Time:</strong> <span id="confTime"></span></p>
+                    </div>
+
+                    <div class="info-section">
+                        <h4>Seats</h4>
+                        <p><strong>Seats:</strong> <span id="confSeats"></span></p>
+                        <p><strong>Total Amount:</strong> <span id="confAmount"></span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="confirmation-actions">
+                <button class="btn btn-primary" onclick="downloadTicket()">Download Ticket</button>
+                <a href="userprofile.html" class="btn btn-secondary">View My Bookings</a>
+                <a href="movies.html" class="btn btn-secondary">Book More Tickets</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+    <script src="confirmation.js"></script>
+</body>
+</html>
